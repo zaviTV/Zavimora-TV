@@ -1,0 +1,10 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zavi-stream-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "stream": {
+    "binding": "STREAM"
+  }
+}
